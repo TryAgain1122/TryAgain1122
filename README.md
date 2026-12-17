@@ -1,116 +1,118 @@
-# 👋 Hi, I'm Rafhael Luis
+<!-- Header banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:3d59a1&height=190&section=header&text=Rafhael%20Luis&fontColor=c0caf5&fontSize=52&fontAlignY=36&desc=Full%20Stack%20Engineer%20%E2%80%A2%20AI%20Engineer%20%E2%80%A2%20Cloud%20%26%20DevOps&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
 
-### 🚀 Full Stack Engineer | AI Engineer | Cloud & DevOps Enthusiast
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=70A5FD&center=true&vCenter=true&width=640&lines=Building+scalable+web+apps+with+Laravel+%2B+Next.js;Shipping+RAG+%26+LLM-powered+features;Deploying+on+AWS+with+Docker+%26+CI%2FCD" alt="Typing intro" />
+</p>
 
-I'm a Full Stack Engineer from the Philippines passionate about building scalable web applications, AI-powered solutions, and cloud infrastructure.
-
-My primary stack includes **Laravel**, **Next.js**, **TypeScript**, **PostgreSQL**, and **Docker**. I'm currently expanding my expertise in **AI Engineering**, **Retrieval-Augmented Generation (RAG)**, **LLM Integration**, **AWS Cloud Infrastructure**, and modern backend architecture.
-
-I enjoy solving complex backend problems, designing clean APIs, optimizing application performance, and building software that creates real-world impact.
-
----
-
-## 🚀 Current Focus
-
-- 🤖 AI Applications & LLM Integration
-- 🧠 RAG (Retrieval-Augmented Generation)
-- ⚡ Laravel & Next.js Development
-- ☁️ AWS Cloud Infrastructure
-- 🐳 Docker & DevOps
-- 🏗️ Backend Architecture & System Design
-- 📈 Performance Optimization
+<p align="center">
+  <a href="https://facebook.com/rafhael.luis.5"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" /></a>
+  <a href="https://instagram.com/rafhaelluissss"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
+  <!-- Recommended for a dev profile — uncomment and fill in:
+  <a href="https://linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:YOU@EMAIL.COM"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://YOUR-PORTFOLIO.COM"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" /></a>
+  -->
+  <img src="https://komarev.com/ghpvc/?username=TryAgain1122&style=flat-square&color=3d59a1&label=Profile+views" />
+</p>
 
 ---
 
-## 💼 Professional Experience
+### 👋 About me
 
-- 💻 Full Stack Web Development
-- 🏗️ REST API Design & Integration
-- 🔐 Authentication & Authorization
-- 📦 Docker & Containerization
-- ☁️ AWS Deployment (EC2, S3, CloudFront, RDS)
-- 🤖 AI Chatbots & Knowledge Base Systems
-- 📊 PostgreSQL Database Design
-- 🚀 CI/CD & Production Deployment
+Full Stack Engineer from the Philippines 🇵🇭. I build **scalable web apps**, **AI-powered features**, and the **cloud infrastructure** they run on.
+My day-to-day stack is **Laravel · Next.js · TypeScript · PostgreSQL · Docker**, and I like the hard backend problems: clean API design, performance tuning, and architecture that holds up in production.
 
----
-
-## 🌐 Connect With Me
-
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/rafhael.luis.5)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/rafhaelluissss)
-
----
-
-# 💻 Tech Stack
-
-### 🚀 Languages
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
----
-
-### 🎨 Frontend
-
-![Next JS](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css)
-![Shadcn UI](https://img.shields.io/badge/shadcn/ui-black?style=for-the-badge)
-![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery)
-![React Hook Form](https://img.shields.io/badge/React_Hook_Form-EC5990?style=for-the-badge&logo=reacthookform)
-![Zustand](https://img.shields.io/badge/Zustand-443E38?style=for-the-badge)
+<table>
+  <tr>
+    <th width="50%">🔭 Currently focused on</th>
+    <th width="50%">🛠️ What I deliver</th>
+  </tr>
+  <tr valign="top">
+    <td>
+      <ul>
+        <li>🤖 LLM integration &amp; AI agents</li>
+        <li>🧠 RAG pipelines with pgvector</li>
+        <li>☁️ AWS infrastructure</li>
+        <li>🏗️ Backend architecture &amp; system design</li>
+        <li>📈 Performance optimization</li>
+      </ul>
+    </td>
+    <td>
+      <ul>
+        <li>💻 Full-stack apps, Laravel + Next.js</li>
+        <li>🔌 REST API design, auth (Sanctum / JWT)</li>
+        <li>🤖 AI chatbots &amp; knowledge-base systems</li>
+        <li>📊 PostgreSQL schema design</li>
+        <li>🚀 Docker, CI/CD, AWS (EC2 · S3 · CloudFront · RDS)</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### ⚙️ Backend
+### 🧰 Tech stack
 
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Hono](https://img.shields.io/badge/Hono-E36002?style=for-the-badge)
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge)
-![Sanctum](https://img.shields.io/badge/Laravel_Sanctum-FF2D20?style=for-the-badge)
+<table>
+  <tr>
+    <td align="right" width="120"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=php,ts,js,java,py&theme=dark" height="40" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Frontend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind&theme=dark" height="40" />
+      &nbsp;
+      <img src="https://img.shields.io/badge/shadcn/ui-000?style=flat-square" />
+      <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" />
+      <img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white" />
+      <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><b>Backend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=laravel,nodejs,prisma&theme=dark" height="40" />
+      &nbsp;
+      <img src="https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white" />
+      <img src="https://img.shields.io/badge/Sanctum-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
+      <img src="https://img.shields.io/badge/JWT-000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><b>Data</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,redis&theme=dark" height="40" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Cloud &amp; DevOps</b></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,githubactions,aws,nginx,linux&theme=dark" height="40" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>AI</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" />
+      <img src="https://img.shields.io/badge/RAG-8A2BE2?style=flat-square" />
+      <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" />
+      <img src="https://img.shields.io/badge/LLM_Integration-111?style=flat-square" />
+      <img src="https://img.shields.io/badge/AI_Agents-6A5ACD?style=flat-square" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 🗄️ Database
+### 📊 GitHub stats
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis)
+<!-- Both cards use the same height so they sit side by side evenly -->
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=TryAgain1122&show_icons=true&theme=tokyonight&hide_border=true&hide=stars,issues&include_all_commits=true&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TryAgain1122&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&hide=html,css" />
+</p>
 
----
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=TryAgain1122&theme=tokyo-night&hide_border=true&area=true" />
+</p>
 
-### ☁️ Cloud & DevOps
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws)
-![NGINX](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
----
-
-### 🤖 AI
-
-![Gemini](https://img.shields.io/badge/Gemini_AI-4285F4?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-8A2BE2?style=for-the-badge)
-![pgvector](https://img.shields.io/badge/pgvector-336791?style=for-the-badge)
-![LLM](https://img.shields.io/badge/LLM-000000?style=for-the-badge)
-![AI Agents](https://img.shields.io/badge/AI_Agents-6A5ACD?style=for-the-badge)
-
----
-
-# 📊 GitHub Analytics
-
-![](https://github-readme-stats.vercel.app/api?username=TryAgain1122&show_icons=true&theme=tokyonight&hide_border=true)
-
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TryAgain1122&theme=tokyonight)
-
-![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TryAgain1122&theme=tokyonight)
-
-![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=TryAgain1122&theme=tokyonight)
+<!-- Footer wave -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3d59a1,100:1a1b27&height=110&section=footer" width="100%" />
